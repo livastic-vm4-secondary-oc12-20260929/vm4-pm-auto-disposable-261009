@@ -1,6 +1,5 @@
 merge_queue:
   max_parallel_checks: 2
-  mode: serial
 
 conflict_resolvers:
   - package-manager: npm
